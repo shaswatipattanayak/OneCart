@@ -1,0 +1,29 @@
+# (The Privacy Filter)
+# This file tells Git (and GitHub) which files to ignore.
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules    
+# is massive and can be re-downloaded anytime
+dist
+# dist is just a temporary folder created when you build the app for production. You don't want to clutter your GitHub with these.
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
